@@ -1,0 +1,13 @@
+Fundamentals of Computer Science (26CSE0107)
+Name: Muskan | Roll No: 2610990164 | Group: G9
+Chitkara University
+
+PRACTICAL 8
+
+AIM:
+To learn and execute basic Linux command-line operations for file management, directory navigation, file viewing and obtaining command help through the terminal.
+
+DETAILS:
+Commands: ls, cd, cp, mv, rm, cat, less, man, --help.
+
+Output and screenshots: see Practical_File_FCS_Muskan.pdf in the root folder.

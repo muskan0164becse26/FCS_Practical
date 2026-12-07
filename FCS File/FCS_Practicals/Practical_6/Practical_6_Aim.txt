@@ -1,0 +1,15 @@
+Fundamentals of Computer Science (26CSE0107)
+Name: Muskan | Roll No: 2610990164 | Group: G9
+Chitkara University
+
+PRACTICAL 6
+
+AIM:
+Implement Linux memory management commands: overview, free, vmstat, memory allocation system calls (malloc, sbrk). Analyse how memory is allocated and utilised by running processes.
+
+DETAILS:
+Programs: sbrk_demo.c (moves the program break by 128 KB and restores it), malloc_threshold.c (small allocation uses the heap, 500 KB allocation uses mmap).
+Commands: free -h, vmstat 1 3, pmap, /proc/<pid>/maps
+Compile: gcc <file>.c -o <name>   Run: ./<name>
+
+Output and screenshots: see Practical_File_FCS_Muskan.pdf in the root folder.

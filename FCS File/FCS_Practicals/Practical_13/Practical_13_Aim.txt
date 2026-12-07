@@ -1,0 +1,13 @@
+Fundamentals of Computer Science (26CSE0107)
+Name: Muskan | Roll No: 2610990164 | Group: G9
+Chitkara University
+
+PRACTICAL 13
+
+AIM:
+To analyze computer system performance by monitoring CPU utilization, memory usage, disk activity and running processes using Linux system monitoring commands such as top, htop, vmstat, iostat and free.
+
+DETAILS:
+Commands: top, htop, vmstat, iostat, free.
+
+Output and screenshots: see Practical_File_FCS_Muskan.pdf in the root folder.

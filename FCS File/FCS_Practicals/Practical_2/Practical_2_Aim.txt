@@ -1,0 +1,13 @@
+Fundamentals of Computer Science (26CSE0107)
+Name: Muskan | Roll No: 2610990164 | Group: G9
+Chitkara University
+
+PRACTICAL 2
+
+AIM:
+Basic commands of Linux OS: navigation (ls, cd), file manipulation (cp, mv, rm) and viewing (cat, less), where is, what is, and their options.
+
+DETAILS:
+Practise directory creation and navigation, file creation, copying, moving, renaming, deleting and viewing, and locating commands with whereis and whatis.
+
+Output and screenshots: see Practical_File_FCS_Muskan.pdf in the root folder.

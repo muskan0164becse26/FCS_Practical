@@ -1,0 +1,17 @@
+Fundamentals of Computer Science (26CSE0107)
+Name: Muskan | Roll No: 2610990164 | Group: G9
+Chitkara University
+
+PRACTICAL 1
+
+AIM:
+a) Installation, configuration and customisation of Linux.
+b) Introduction to GCC compiler: basics of GCC, compilation and execution of a program.
+c) Time stamping; automating the execution using a makefile.
+
+DETAILS:
+Install Linux in Oracle VirtualBox, install GCC, compile and run C programs, check file timestamps with stat, and build a multi-file C project with make.
+Files: main.c, add.c, sub.c, mul.c, calc.h, makefile, hello.c
+Run: make  then  ./test.exe   (clean with: make clean)
+
+Output and screenshots: see Practical_File_FCS_Muskan.pdf in the root folder.

@@ -1,0 +1,13 @@
+Fundamentals of Computer Science (26CSE0107)
+Name: Muskan | Roll No: 2610990164 | Group: G9
+Chitkara University
+
+PRACTICAL 4
+
+AIM:
+Execute the basic and user status commands: su, sudo, man, help, history, who, whoami, id, uname, uptime, free, tty, cal, date, hostname, reboot, clear and their options.
+
+DETAILS:
+Observe user, system and session information using these commands.
+
+Output and screenshots: see Practical_File_FCS_Muskan.pdf in the root folder.

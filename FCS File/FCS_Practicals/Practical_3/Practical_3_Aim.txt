@@ -1,0 +1,13 @@
+Fundamentals of Computer Science (26CSE0107)
+Name: Muskan | Roll No: 2610990164 | Group: G9
+Chitkara University
+
+PRACTICAL 3
+
+AIM:
+Execute directory-oriented commands: cd, pwd, mkdir, rmdir and their options.
+
+DETAILS:
+Create, enter, list and remove directories and check the current path.
+
+Output and screenshots: see Practical_File_FCS_Muskan.pdf in the root folder.

@@ -1,0 +1,13 @@
+Fundamentals of Computer Science (26CSE0107)
+Name: Muskan | Roll No: 2610990164 | Group: G9
+Chitkara University
+
+PRACTICAL 12
+
+AIM:
+To understand the concept of virtualization by creating and using a virtual machine in a virtualization environment.
+
+DETAILS:
+Create and run a virtual machine in VirtualBox.
+
+Output and screenshots: see Practical_File_FCS_Muskan.pdf in the root folder.

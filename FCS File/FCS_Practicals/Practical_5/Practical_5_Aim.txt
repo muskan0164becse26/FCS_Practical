@@ -1,0 +1,14 @@
+Fundamentals of Computer Science (26CSE0107)
+Name: Muskan | Roll No: 2610990164 | Group: G9
+Chitkara University
+
+PRACTICAL 5
+
+AIM:
+Write programs to create and manage processes using system calls such as fork(), exec() and wait(). Study parent-child relationships and process lifecycle behaviour in Linux.
+
+DETAILS:
+Programs: fork_demo.c (process creation, PID/PPID), exec_demo.c (execlp replaces the child image with ls -l), wait_demo.c (parent waits for child and reads exit status 42).
+Compile: gcc -Wall <file>.c -o <name>   Run: ./<name>
+
+Output and screenshots: see Practical_File_FCS_Muskan.pdf in the root folder.

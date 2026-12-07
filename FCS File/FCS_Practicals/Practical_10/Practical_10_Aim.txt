@@ -1,0 +1,13 @@
+Fundamentals of Computer Science (26CSE0107)
+Name: Muskan | Roll No: 2610990164 | Group: G9
+Chitkara University
+
+PRACTICAL 10
+
+AIM:
+To understand the basic concepts of cloud computing, including cloud service models (IaaS, PaaS, SaaS) and deployment models through hands-on activities.
+
+DETAILS:
+Hands-on exploration of cloud service and deployment models.
+
+Output and screenshots: see Practical_File_FCS_Muskan.pdf in the root folder.

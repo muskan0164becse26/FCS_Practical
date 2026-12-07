@@ -1,0 +1,13 @@
+Fundamentals of Computer Science (26CSE0107)
+Name: Muskan | Roll No: 2610990164 | Group: G9
+Chitkara University
+
+PRACTICAL 11
+
+AIM:
+To create and configure a cloud-based virtual machine and perform basic Linux operations on the virtual machine.
+
+DETAILS:
+Create a cloud VM, connect to it and run basic Linux commands.
+
+Output and screenshots: see Practical_File_FCS_Muskan.pdf in the root folder.

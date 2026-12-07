@@ -1,0 +1,13 @@
+Fundamentals of Computer Science (26CSE0107)
+Name: Muskan | Roll No: 2610990164 | Group: G9
+Chitkara University
+
+PRACTICAL 9
+
+AIM:
+To create and manage a GitHub repository and synchronise local and remote repositories using basic Git commands.
+
+DETAILS:
+Commands: git remote add origin, git push, git pull, git clone.
+
+Output and screenshots: see Practical_File_FCS_Muskan.pdf in the root folder.
